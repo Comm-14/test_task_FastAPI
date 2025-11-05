@@ -38,3 +38,4 @@ PGADMIN_PASSWORD=admin123
 docker-compose up --build
 
 API: http://localhost:8000/docs
+pgAdmin: http://localhost:8080
